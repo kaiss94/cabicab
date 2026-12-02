@@ -841,7 +841,7 @@
     <a href="#" class="nav-logo">CABI<span>CAB</span></a>
     <ul class="nav-links">
       <li><a href="#services" data-i18n="nav.services">Services</a></li>
-      <li><a href="tarifs.html" data-i18n="nav.tarifs">Tarifs</a></li>
+      <li><a href="/tarifs" data-i18n="nav.tarifs">Tarifs</a></li>
       <li><a href="#zones" data-i18n="nav.zones">Zones</a></li>
       <li><a href="#reservation" data-i18n="nav.contact">Contact</a></li>
     </ul>
@@ -1546,7 +1546,7 @@
       pax: state.pax, bags: state.bag,
       zA, zB,
     });
-    window.location.href = 'reservation.html?' + params.toString();
+    window.location.href = '/reservation?' + params.toString();
   }
 
   // Charger les prix serveur au démarrage (met à jour le cache localStorage)
